@@ -1,0 +1,429 @@
+{
+ "title": "Registering your new address in Berlin (Anmeldung)",
+ "summary": "This tells the city that you now live at your new address. You bring it, filled in, to an appointment at a Bürgeramt (citizens' office). No deadline is printed on it, but Berlin's website says to register within 14 days of moving in. One sheet has room for two people.",
+ "lang": "en",
+ "gather": [
+  "Your valid passport or national ID card, for everyone moving in (originals)",
+  "Wohnungsgeberbestätigung: a signed confirmation from your landlord that you moved in. Berlin does not accept the rental contract instead",
+  "Your move-in date and full new address, with postcode",
+  "Your last address in Germany and the date you left it, if you had one",
+  "Birth or marriage certificate if you have it: Berlin may ask for these at a first registration"
+ ],
+ "pages": [
+  {
+   "boxes": [
+    {
+     "rect": [
+      88,
+      62,
+      571,
+      133
+     ],
+     "kind": "skip",
+     "label": "Tagesstempel / Amtl. Vermerke",
+     "means": "Date stamp and official notes",
+     "write": "Leave empty. The office uses this."
+    },
+    {
+     "rect": [
+      876,
+      62,
+      1361,
+      133
+     ],
+     "kind": "skip",
+     "label": "(no printed label)",
+     "means": "Blank space in the header",
+     "write": "Leave empty. Nothing is asked here."
+    },
+    {
+     "found": [
+      1
+     ],
+     "kind": "ask",
+     "label": "Gemeindekennzahl (Neue Wohnung)",
+     "means": "Municipality code of the new home",
+     "write": "Leave it empty for now and ask at the counter: \"Do I need to fill in the Gemeindekennzahl?\"",
+     "note": "This is an official code, not your postcode. The form does not say who fills it in."
+    },
+    {
+     "found": [
+      "3-5"
+     ],
+     "kind": "fill",
+     "label": "Die neue Wohnung ist: alleinige Wohnung / Hauptwohnung / Nebenwohnung",
+     "means": "What your new home is: only, main or second home",
+     "write": "Tick one. Alleinige Wohnung: your only home in Germany. Hauptwohnung: you have several homes in Germany and live mostly in this one. Nebenwohnung: an extra home in Germany.",
+     "note": "Only homes in Germany count. A home you keep abroad does not make this one a second home.",
+     "rect": [
+      270,
+      226,
+      716,
+      271
+     ]
+    },
+    {
+     "found": [
+      9
+     ],
+     "kind": "fill",
+     "label": "Tag des Einzugs",
+     "means": "Date you moved in",
+     "write": "The day you actually moved in, as day.month.year. It should match your landlord's confirmation.",
+     "example": "01.03.2031"
+    },
+    {
+     "found": [
+      10
+     ],
+     "kind": "fill",
+     "label": "Postleitzahl, Gemeinde, Ortsteil",
+     "means": "New home: postcode, city, district",
+     "write": "The five-digit postcode, then Berlin, then your part of the city.",
+     "example": "10999 Berlin, Kreuzberg"
+    },
+    {
+     "found": [
+      13
+     ],
+     "kind": "fill",
+     "label": "Straße, Hausnummer, Zusätze (Neue Wohnung)",
+     "means": "New home: street, house number, extra details",
+     "write": "Your street and number. Add details that help locate the flat, such as rear building or floor.",
+     "example": "Musterstraße 12, Hinterhaus, 3. OG"
+    },
+    {
+     "found": [
+      2
+     ],
+     "kind": "ask",
+     "label": "Gemeindekennzahl (Bisherige Wohnung)",
+     "means": "Municipality code of the previous home",
+     "write": "Same as for the new home: leave it empty and ask at the counter."
+    },
+    {
+     "found": [
+      "6-8"
+     ],
+     "kind": "fill",
+     "label": "Die (letzte) bisherige Wohnung (im Inland) war: alleinige Wohnung / Hauptwohnung / Nebenwohnung",
+     "means": "What your last home in Germany was",
+     "write": "Tick only, main or second home, as for the new one. Never lived in Germany before? Leave all three empty.",
+     "note": "\"Im Inland\" means inside Germany.",
+     "rect": [
+      940,
+      226,
+      1360,
+      271
+     ]
+    },
+    {
+     "found": [
+      11
+     ],
+     "kind": "fill",
+     "label": "Tag des Auszugs",
+     "means": "Date you moved out of the previous home",
+     "write": "The day you left your last home in Germany, as day.month.year.",
+     "example": "28.02.2031",
+     "note": "Coming straight from abroad and never lived in Germany? Ask whether they want the date you left your home abroad."
+    },
+    {
+     "found": [
+      12
+     ],
+     "kind": "fill",
+     "label": "Postleitzahl, Gemeinde/Kreis/Land",
+     "means": "Previous home: postcode, town, district, state",
+     "write": "For your last home in Germany: postcode and town, plus the district and state if you know them.",
+     "example": "04109 Leipzig, Sachsen",
+     "note": "Never lived in Germany? The form does not say whether your address abroad goes here. Ask, and fill in the country under \"Bei Zuzug aus dem Ausland\"."
+    },
+    {
+     "found": [
+      14
+     ],
+     "kind": "fill",
+     "label": "Straße, Hausnummer, Zusätze (Bisherige Wohnung)",
+     "means": "Previous home: street, house number, extra details",
+     "write": "Street and number of that same previous home.",
+     "example": "Beispielweg 5"
+    },
+    {
+     "found": [
+      15
+     ],
+     "kind": "fill",
+     "label": "Bei Zuzug aus dem Ausland Staat",
+     "means": "If you are arriving from abroad: which country",
+     "write": "The country you moved from. Leave it empty if you moved from inside Germany.",
+     "example": "Portugal",
+     "note": "This is where you lived before, not your nationality."
+    },
+    {
+     "rect": [
+      88,
+      412,
+      1003,
+      475
+     ],
+     "kind": "skip",
+     "label": "(no printed label)",
+     "means": "Blank row with no question",
+     "write": "Leave empty. The form does not say what it is for."
+    },
+    {
+     "found": [
+      "16-19"
+     ],
+     "kind": "fill",
+     "label": "Wird die bisherige Wohnung beibehalten? Nein / Ja, und zwar als Hauptwohnung / Nebenwohnung",
+     "means": "Are you keeping your previous home?",
+     "write": "Nein: no, you gave it up. Ja: yes, then also tick whether it stays your main home (Hauptwohnung) or becomes a second home (Nebenwohnung).",
+     "note": "Keeping a home abroad? The form does not say how to answer: ask at the counter.",
+     "rect": [
+      440,
+      480,
+      1220,
+      509
+     ]
+    },
+    {
+     "found": [
+      20,
+      21
+     ],
+     "kind": "fill",
+     "label": "Haben die unten aufgeführten Personen noch weitere Wohnungen in Deutschland?",
+     "means": "Do the people listed below have any other homes in Germany?",
+     "write": "Nein: no. Ja: yes, and then you also need the extra sheet (Beiblatt).",
+     "note": "The Beiblatt is a separate form on Berlin's website, on the same page as this one.",
+     "rect": [
+      757,
+      516,
+      985,
+      545
+     ]
+    },
+    {
+     "found": [
+      22
+     ],
+     "kind": "fill",
+     "label": "1 - Familienname, ggf. Doktorgrad / Passname",
+     "means": "Person 1 (you): surname, doctorate if you have one, name in passport",
+     "write": "Your surname as in your passport. Add \"Dr.\" only if you hold a doctorate.",
+     "example": "SAMPLE",
+     "note": "\"Passname\" matters if your passport shows your name differently. Not sure? Copy the passport and ask."
+    },
+    {
+     "found": [
+      23
+     ],
+     "kind": "fill",
+     "label": "Vornamen (Rufnamen unterstreichen)",
+     "means": "All your first names, with the one you use underlined",
+     "write": "Write every first and middle name in your passport, then underline the one people call you by.",
+     "example": "Alex Robin (underline Alex)"
+    },
+    {
+     "found": [
+      24
+     ],
+     "kind": "fill",
+     "label": "Geburtsname",
+     "means": "Surname at birth",
+     "write": "Your surname at birth, if it differs from the one you use now.",
+     "example": "EXAMPLE",
+     "note": "Never changed your name? The form does not say whether to repeat it: ask, or leave it empty."
+    },
+    {
+     "found": [
+      25
+     ],
+     "kind": "fill",
+     "label": "Geschlecht",
+     "means": "Sex / gender",
+     "write": "Write it out in German as in your passport: männlich (male), weiblich (female).",
+     "note": "Your passport shows something else, such as X? Ask the office which wording to use."
+    },
+    {
+     "found": [
+      26
+     ],
+     "kind": "fill",
+     "label": "Tag, Ort, Land der Geburt",
+     "means": "Date, place and country of birth",
+     "write": "All three on one line, with the date as day.month.year.",
+     "example": "14.07.1990, Lyon, Frankreich"
+    },
+    {
+     "found": [
+      27
+     ],
+     "kind": "ask",
+     "label": "Religionsgesellschaft",
+     "means": "Religious community you legally belong to",
+     "write": "Ask before you write anything if you were baptised or belong to a church: \"Which entry applies to me, and will I pay church tax (Kirchensteuer)?\" If you belong to none, ask how to enter that (\"keine\" means none).",
+     "note": "It can affect your pay: the registration office stores membership of tax-collecting religious communities for wage tax. Answer truthfully."
+    },
+    {
+     "found": [
+      28
+     ],
+     "kind": "fill",
+     "label": "Staatsangehörigkeiten",
+     "means": "Nationalities",
+     "write": "List every nationality you currently hold.",
+     "example": "französisch, kanadisch"
+    },
+    {
+     "found": [
+      29
+     ],
+     "kind": "fill",
+     "label": "Ordens- Künstlername",
+     "means": "Religious-order name or stage name",
+     "write": "Leave empty unless you have one."
+    },
+    {
+     "rect": [
+      490,
+      935,
+      1360,
+      958
+     ],
+     "kind": "fill",
+     "label": "2 - Familienmitglied ist:",
+     "means": "Person 2: how they are related to you",
+     "write": "Only if a family member moves in with you. Write the relationship, for example Ehefrau (wife), Ehemann (husband), Kind (child).",
+     "example": "Kind"
+    },
+    {
+     "found": [
+      "30-37"
+     ],
+     "kind": "fill",
+     "label": "2 - Familienname ... Ordens- Künstlername",
+     "means": "Person 2: the same eight answers as for person 1",
+     "write": "Fill in line by line exactly as for person 1. Moving in alone? Leave the whole block empty.",
+     "note": "Flatmates who are not family register separately. More than two people in the family: ask for a second sheet. The religion line needs the same care."
+    },
+    {
+     "found": [
+      38
+     ],
+     "kind": "fill",
+     "label": "Familienstand (1 oder 1 und 2)",
+     "means": "Marital status of person 1, or of 1 and 2",
+     "write": "ledig (single), verheiratet (married), geschieden (divorced), verwitwet (widowed), or eingetragene Lebenspartnerschaft (registered partnership).",
+     "example": "verheiratet"
+    },
+    {
+     "found": [
+      39,
+      40
+     ],
+     "kind": "fill",
+     "label": "Angaben zur Eheschließung / Lebenspartnerschaft (Datum, Ort, Land AZ)",
+     "means": "Marriage or partnership: date, place, country, file number",
+     "write": "Copy these from your certificate. Leave empty if you have never been married or in a registered partnership.",
+     "example": "20.05.2018, Porto, Portugal",
+     "note": "AZ is the reference number on the certificate. The small box on the right has no label of its own: ask if the number goes there. Divorced or widowed: ask what they need."
+    },
+    {
+     "found": [
+      41
+     ],
+     "kind": "fill",
+     "label": "Dokumente: Name, Vorname",
+     "means": "First ID document: whose it is",
+     "write": "Surname, then first name of the person the document belongs to.",
+     "example": "SAMPLE, Alex"
+    },
+    {
+     "found": [
+      42
+     ],
+     "kind": "fill",
+     "label": "Art",
+     "means": "Type of document",
+     "write": "Use the form's code: PA = identity card, RP = passport, KP = child's passport.",
+     "example": "RP"
+    },
+    {
+     "found": [
+      43
+     ],
+     "kind": "fill",
+     "label": "Ausstellungsbehörde",
+     "means": "Authority that issued it",
+     "write": "Copy it from the document, usually marked \"Authority\".",
+     "example": "Préfecture du Rhône"
+    },
+    {
+     "found": [
+      44
+     ],
+     "kind": "fill",
+     "label": "Seriennummer",
+     "means": "Document number",
+     "write": "Copy the passport or ID card number, letters included.",
+     "example": "X00000000"
+    },
+    {
+     "found": [
+      45
+     ],
+     "kind": "fill",
+     "label": "Datum",
+     "means": "Date of issue",
+     "write": "The date the document was issued, as day.month.year.",
+     "example": "03.02.2025"
+    },
+    {
+     "found": [
+      46
+     ],
+     "kind": "fill",
+     "label": "gültig bis",
+     "means": "Valid until",
+     "write": "The expiry date, as day.month.year.",
+     "example": "02.02.2035"
+    },
+    {
+     "found": [
+      "47-52"
+     ],
+     "kind": "fill",
+     "label": "Name, Vorname / Art / Ausstellungsbehörde / Seriennummer / Datum / gültig bis",
+     "means": "Second ID document, same six answers as above",
+     "write": "For person 2, or for a second document of your own. Otherwise leave empty.",
+     "rect": [
+      88,
+      1588,
+      1362,
+      1734
+     ]
+    },
+    {
+     "rect": [
+      760,
+      1804,
+      1361,
+      1901
+     ],
+     "found": [
+      53
+     ],
+     "kind": "sign",
+     "label": "Datum, Unterschrift eines/einer der Meldepflichtigen oder einer Person mit Betreuungsvollmacht",
+     "means": "Date and signature",
+     "write": "Sign last, once everything is filled in. You are officially declaring that you live at the new address and that these details are right. One of the people registering signs, or someone with legal authority to act for them.",
+     "note": "Registering wrongly or late can be fined up to 1,000 euros (section 54 of the federal registration law). If someone else goes to the appointment for you, you still sign this form yourself."
+    }
+   ],
+   "not_boxes": []
+  }
+ ]
+}

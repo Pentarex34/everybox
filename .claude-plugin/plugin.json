@@ -1,0 +1,19 @@
+{
+  "name": "everybox",
+  "version": "1.0.0",
+  "description": "Photograph any form, get the same page back with every box numbered and explained in your language.",
+  "author": {
+    "name": "Pentarex34"
+  },
+  "homepage": "https://github.com/Pentarex34/everybox",
+  "repository": "https://github.com/Pentarex34/everybox",
+  "license": "MIT",
+  "keywords": [
+    "forms",
+    "paperwork",
+    "translation",
+    "accessibility",
+    "expats",
+    "agent-skill"
+  ]
+}

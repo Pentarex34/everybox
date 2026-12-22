@@ -1,0 +1,14 @@
+{
+  "name": "everybox",
+  "owner": {
+    "name": "Pentarex34"
+  },
+  "description": "Photograph any form, get the same page back with every box numbered and explained in your language.",
+  "plugins": [
+    {
+      "name": "everybox",
+      "source": "./",
+      "description": "Photograph any form, get the same page back with every box numbered and explained in your language."
+    }
+  ]
+}
